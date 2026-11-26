@@ -1,24 +1,16 @@
-body{
-    margin:0;
-    padding:0;
-    height:100vh;
-    background:linear-gradient(45deg,#ff6b6b,#4ecdc4,#45b7d1,#f9ca24);
-    background-size:400% 400%;
-    animation: colorchange 8s infinite;
+p {
+   text-align: center;
 }
 
-@keyframes colorchange
-{
-    0%{
-        background-position:0% 50%;
-    }
-
-    50%{
-        background-position:100% 50%;
-    }
-
-    100%{
-        background-position:0% 50%;
-    }
+a {
+   text-decoration: none;
 }
 
+#one {
+   font-family: arial;
+   
+}
+
+#two {
+   font-family: verdana;
+}
