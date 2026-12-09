@@ -1,7 +1,37 @@
-div {
-    width:100px;
-    height:100px;   
-    margin:25px;
-    padding:25px;
-    display: inline;
+* {
+    background-color:rgb(251, 229, 121);
+}
+
+h1 {
+    color: rgb(4, 4, 4);
+    text-align: center;
+}
+ 
+p{
+    color: rgb(4, 4, 4);
+    text-align: left;
+    size: 20px;
+}
+ option{
+    color: rgb(4, 4, 4);
+    text-align: left;
+    size: 20px;
+    background-color: rgb(237, 243, 243);
+}
+
+feedback{
+    color: rgb(4, 4, 4);
+    text-align: left;
+    size: 20px;
+}
+placeholder{
+    color: rgb(117, 39, 224);
+    text-align: left;
+    size: 20px;
+}
+
+image{
+    
+    text-align: right;
+    size: 67px;
 }
